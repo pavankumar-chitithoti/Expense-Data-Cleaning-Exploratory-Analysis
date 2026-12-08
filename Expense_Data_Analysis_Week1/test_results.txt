@@ -1,0 +1,14 @@
+test_01_sample_dataset_normal (test_expense_analysis.ExpenseTests.test_01_sample_dataset_normal) ... ok
+test_02_missing_fields (test_expense_analysis.ExpenseTests.test_02_missing_fields) ... ok
+test_03_normalized_duplicates (test_expense_analysis.ExpenseTests.test_03_normalized_duplicates) ... ok
+test_04_zero_single_row_boundary (test_expense_analysis.ExpenseTests.test_04_zero_single_row_boundary) ... ok
+test_05_invalid_amount_and_date_boundary (test_expense_analysis.ExpenseTests.test_05_invalid_amount_and_date_boundary) ... ok
+test_06_empty_dataset_boundary (test_expense_analysis.ExpenseTests.test_06_empty_dataset_boundary) ... ok
+test_07_missing_column_boundary (test_expense_analysis.ExpenseTests.test_07_missing_column_boundary) ... ok
+test_08_generated_files_normal (test_expense_analysis.ExpenseTests.test_08_generated_files_normal) ... ok
+test_09_empty_chart_boundary (test_expense_analysis.ExpenseTests.test_09_empty_chart_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.259s
+
+OK

@@ -1,0 +1,25 @@
+DATA CLEANING AUDIT
+original_rows: 18
+missing_cells_before: 2
+invalid_rows_removed: 2
+duplicates_removed: 2
+cleaned_rows: 14
+missing_cells_after: 0
+
+CATEGORY TOTALS (INR)
+     Category  Total_Amount
+        Bills       1400.00
+     Shopping       1050.00
+    Education        550.00
+         Food        550.00
+    Transport        300.00
+Uncategorized        100.00
+
+DESCRIPTIVE STATISTICS
+count: 14
+total: 3950.00
+mean: 282.14
+median: 190.00
+minimum: 0.00
+maximum: 900.00
+std: 245.48
